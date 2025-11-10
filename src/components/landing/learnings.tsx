@@ -1,29 +1,40 @@
+import { InfiniteMovingCards } from '@/components/ui/infinite-moving-cards';
 import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from '@/components/ui/carousel';
-import { Card, CardContent } from '@/components/ui/card';
+  FlutterIcon,
+  DartIcon,
+  SqliteIcon,
+  PostgresqlIcon,
+  ReactIcon,
+  TypescriptIcon,
+  JavascriptIcon,
+  JavaIcon,
+  HtmlIcon,
+  CssIcon,
+  PhpIcon,
+  OracleIcon,
+  GitIcon,
+  KotlinIcon,
+  CodeigniterIcon,
+  MysqlIcon,
+} from '@/components/ui/tech-icons';
 
 const learnings = [
-  'Flutter',
-  'Dart',
-  'SQLite',
-  'PostgreSQL',
-  'React',
-  'TypeScript',
-  'JavaScript',
-  'Java',
-  'HTML',
-  'CSS',
-  'PHP',
-  'Oracle',
-  'Git',
-  'Kotlin',
-  'CodeIgniter 4',
-  'MySQL',
+  { icon: <FlutterIcon className="h-16 w-16" />, name: 'Flutter' },
+  { icon: <DartIcon className="h-16 w-16" />, name: 'Dart' },
+  { icon: <SqliteIcon className="h-16 w-16" />, name: 'SQLite' },
+  { icon: <PostgresqlIcon className="h-16 w-16" />, name: 'PostgreSQL' },
+  { icon: <ReactIcon className="h-16 w-16" />, name: 'React' },
+  { icon: <TypescriptIcon className="h-16 w-16" />, name: 'TypeScript' },
+  { icon: <JavascriptIcon className="h-16 w-16" />, name: 'JavaScript' },
+  { icon: <JavaIcon className="h-16 w-16" />, name: 'Java' },
+  { icon: <HtmlIcon className="h-16 w-16" />, name: 'HTML' },
+  { icon: <CssIcon className="h-16 w-16" />, name: 'CSS' },
+  { icon: <PhpIcon className="h-16 w-16" />, name: 'PHP' },
+  { icon: <OracleIcon className="h-16 w-16" />, name: 'Oracle' },
+  { icon: <GitIcon className="h-16 w-16" />, name: 'Git' },
+  { icon: <KotlinIcon className="h-16 w-16" />, name: 'Kotlin' },
+  { icon: <CodeigniterIcon className="h-16 w-16" />, name: 'CodeIgniter 4' },
+  { icon: <MysqlIcon className="h-16 w-16" />, name: 'MySQL' },
 ];
 
 const Learnings = () => {
@@ -40,31 +51,9 @@ const Learnings = () => {
             </p>
           </div>
         </div>
-        <div className="mx-auto max-w-5xl pt-12">
-          <Carousel
-            opts={{
-              align: 'start',
-              loop: true,
-            }}
-            className="w-full"
-          >
-            <CarouselContent>
-              {learnings.map((skill) => (
-                <CarouselItem key={skill} className="md:basis-1/2 lg:basis-1/4">
-                  <div className="p-1">
-                    <Card>
-                      <CardContent className="flex aspect-square items-center justify-center p-6">
-                        <span className="text-xl font-semibold text-primary">{skill}</span>
-                      </CardContent>
-                    </Card>
-                  </div>
-                </CarouselItem>
-              ))}
-            </CarouselContent>
-            <CarouselPrevious />
-            <CarouselNext />
-          </Carousel>
-        </div>
+      </div>
+      <div className="relative flex flex-col items-center justify-center overflow-hidden rounded-md pt-12">
+        <InfiniteMovingCards items={learnings} direction="right" speed="slow" />
       </div>
     </section>
   );
