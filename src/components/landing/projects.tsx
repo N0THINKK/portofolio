@@ -53,10 +53,10 @@ const Projects = () => {
                 Developed the Adibasa application, which involved creating a cross-platform mobile app with Flutter for the front-end, and a robust back-end using JavaScript and TypeScript with Node.js.
               </p>
               <div className="flex flex-wrap gap-2">
-                <Badge variant="secondary">Flutter</Badge>
-                <Badge variant="secondary">JavaScript</Badge>
-                <Badge variant="secondary">TypeScript</Badge>
-                <Badge variant="secondary">Node.js</Badge>
+                <Badge>Flutter</Badge>
+                <Badge>JavaScript</Badge>
+                <Badge>TypeScript</Badge>
+                <Badge>Node.js</Badge>
               </div>
             </CardContent>
           </Card>
@@ -92,10 +92,10 @@ const Projects = () => {
                 Built a feature-rich auction application using the CodeIgniter 4 framework for PHP. The system is powered by a MySQL database to manage users, items, and bids in real-time.
               </p>
               <div className="flex flex-wrap gap-2">
-                <Badge variant="secondary">CodeIgniter 4</Badge>
-                <Badge variant="secondary">PHP</Badge>
-                <Badge variant="secondary">MySQL</Badge>
-                <Badge variant="secondary">Bootstrap</Badge>
+                <Badge>CodeIgniter 4</Badge>
+                <Badge>PHP</Badge>
+                <Badge>MySQL</Badge>
+                <Badge>Bootstrap</Badge>
               </div>
             </CardContent>
           </Card>

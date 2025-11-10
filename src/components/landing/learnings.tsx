@@ -1,4 +1,11 @@
-import { Badge } from '@/components/ui/badge';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from '@/components/ui/carousel';
+import { Card, CardContent } from '@/components/ui/card';
 
 const learnings = [
   'Flutter',
@@ -34,13 +41,29 @@ const Learnings = () => {
           </div>
         </div>
         <div className="mx-auto max-w-5xl pt-12">
-          <div className="flex flex-wrap justify-center gap-4">
-            {learnings.map((skill) => (
-              <Badge key={skill} variant="secondary" className="px-4 py-2 text-lg">
-                {skill}
-              </Badge>
-            ))}
-          </div>
+          <Carousel
+            opts={{
+              align: 'start',
+              loop: true,
+            }}
+            className="w-full"
+          >
+            <CarouselContent>
+              {learnings.map((skill) => (
+                <CarouselItem key={skill} className="md:basis-1/2 lg:basis-1/4">
+                  <div className="p-1">
+                    <Card>
+                      <CardContent className="flex aspect-square items-center justify-center p-6">
+                        <span className="text-xl font-semibold text-primary">{skill}</span>
+                      </CardContent>
+                    </Card>
+                  </div>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            <CarouselPrevious />
+            <CarouselNext />
+          </Carousel>
         </div>
       </div>
     </section>
