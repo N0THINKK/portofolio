@@ -16,6 +16,12 @@ import {
   KotlinIcon,
   CodeigniterIcon,
   MysqlIcon,
+  NextjsIcon,
+  TailwindCssIcon,
+  FirebaseIcon,
+  ShadcnuiIcon,
+  ReactHookFormIcon,
+  ZodIcon,
 } from '@/components/ui/tech-icons';
 
 const learnings = [
@@ -37,6 +43,15 @@ const learnings = [
   { icon: <MysqlIcon className="h-16 w-16" />, name: 'MySQL' },
 ];
 
+const newLearnings = [
+  { icon: <NextjsIcon className="h-16 w-16" />, name: 'Next.js' },
+  { icon: <TailwindCssIcon className="h-16 w-16" />, name: 'Tailwind CSS' },
+  { icon: <FirebaseIcon className="h-16 w-16" />, name: 'Firebase' },
+  { icon: <ShadcnuiIcon className="h-16 w-16" />, name: 'Shadcn/ui' },
+  { icon: <ReactHookFormIcon className="h-16 w-16" />, name: 'React Hook Form' },
+  { icon: <ZodIcon className="h-16 w-16" />, name: 'Zod' },
+];
+
 const Learnings = () => {
   return (
     <section id="learnings" className="w-full py-12 md:py-24 lg:py-32">
@@ -54,6 +69,7 @@ const Learnings = () => {
       </div>
       <div className="relative flex flex-col items-center justify-center overflow-hidden rounded-md pt-12">
         <InfiniteMovingCards items={learnings} direction="right" speed="slow" />
+        <InfiniteMovingCards items={newLearnings} direction="left" speed="slow" />
       </div>
     </section>
   );
